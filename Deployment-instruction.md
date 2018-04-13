@@ -23,7 +23,7 @@ Use git to get the latest release on master branch.
 git clone https://github.com/ZhangDubhe/django-test-livebook.git
 ```
 
-### 4. runserver
+# 5. runserver
 ```bash
 cd django-test-livebook/collection
 python3 manage.py runserver
